@@ -1,6 +1,6 @@
 # [DNP3 Protocol](http://www.freyrscada.com/dnp3-ieee-1815.php)
 
-Distributed Network Protocol 3 ( DNP3 ) Protocol is a set of communications protocols used between components in process automation systems. Its main use is in utilities such as electric and water companies. 
+Distributed Network Protocol 3 ( DNP3 ) is a set of communications protocols used between components in process automation systems. Its main use is in utilities such as electric and water companies. 
 
 Usage in other industries is not common. It was developed for communications between various types of data acquisition and control equipment. It plays a crucial role in SCADA systems, where it is used by SCADA Master Stations (a.k.a. Control Centers), Remote Terminal Units (RTUs), and Intelligent Electronic Devices (IEDs). It is primarily used for communications between a master station and RTUs or IEDs.
 
@@ -15,7 +15,7 @@ support CROB, analog output command with "select-before-operate" or "direct-exec
 Industry proven, tested with all leading test tools
 
 
-[![DNP3 Protocol](dnpw320x220.jpg)](http://www.freyrscada.com/dnp3-ieee-1815.php)
+[![DNP3 Protocol](https://github.com/FreyrSCADA/DNP3/raw/master/img/dnpw320x220.jpg)](http://www.freyrscada.com/dnp3-ieee-1815.php)
 
 Make your RTU, protocol converter, Gateway, HMI, Data concentrator compatible with dnp3.
 
@@ -29,12 +29,6 @@ Make your RTU, protocol converter, Gateway, HMI, Data concentrator compatible wi
 
 
 
-![dnp3-source-code-library-stack](https://user-images.githubusercontent.com/36699069/191223289-84205d09-0062-4707-9242-b2f4340f7b70.jpg)
-![dnpclientsimlogo_thump](https://user-images.githubusercontent.com/36699069/191223293-0667e1a7-a8e9-4257-b0ec-9da9d15a9279.jpg)
-![dnpserversimlogo_thump](https://user-images.githubusercontent.com/36699069/191223296-e7bce88e-2e3d-45db-a9e3-9f6566416705.jpg)
-![dnpw320x220](https://user-images.githubusercontent.com/36699069/191223297-8515bb90-abfc-4d86-a9b5-88422a0e4876.jpg)
-![dnpw320x220_linux_sdk](https://user-images.githubusercontent.com/36699069/191223301-43babe7a-5edb-4230-9380-75b67dc4a8ee.jpg)
-![dnpw320x220_win_sdk](https://user-images.githubusercontent.com/36699069/191223309-90b35ddf-e169-4cb2-9f1f-3f54d3cfc436.jpg)
 # [Download Evaluation Kit - DNP3 Protocol Development Bundle](http://www.freyrscada.com/dnp3-ieee-1815.php#Download-DNP3-Development-Bundle)
 
 In the Development Bundle, We included DNP3 Outstation Server Simulator, Master Client Simulator, Windows ( C, C++, C# Programming ), Linux (POSIX C , C++) SDK, Source code available
@@ -56,7 +50,7 @@ Low memory footprint, easy start on any hardware platform, can operate with or w
 high configurability allows to use required features only, royalty-free licensing.
 
 
-[![DNP3 Code Windows C C++ C# .net Linux Arm POSIX](dnp3-source-code-library-stack.jpg)](http://www.freyrscada.com/dnp3-ieee-1815-Source-Code-Library.html)
+[![DNP3 Code Windows C C++ C# .net Linux Arm POSIX](https://github.com/FreyrSCADA/DNP3/raw/master/img/dnp3-source-code-library-stack.jpg)](http://www.freyrscada.com/dnp3-ieee-1815-Source-Code-Library.html)
 
 
 ## Salient Features
@@ -153,7 +147,7 @@ Simulator window shows the status & connection port number.
 
 The user can update the monitoring Point information.The following parameters can change Value and quality bits. 
 
-[![DNP3 Outstation RTU IED Server Simulator](./img/dnpserversimlogo_thump.jpg)](http://www.freyrscada.com/dnp3-ieee-1815-Server-Simulator.php)
+[![DNP3 Outstation RTU IED Server Simulator](https://github.com/FreyrSCADA/DNP3/raw/master/img/dnpserversimlogo_thump.jpg)](http://www.freyrscada.com/dnp3-ieee-1815-Server-Simulator.php)
 
 
 ## Features
@@ -220,7 +214,7 @@ support CROB, analog output command with "select-before-operate" or "direct-exec
 
 Industry proven, tested with all leading test tools
 
-[![DNP3 Client Master Simulator](./img/dnpclientsimlogo_thump.jpg)](http://www.freyrscada.com/dnp3-ieee-1815-Client-Simulator.php)
+[![DNP3 Client Master Simulator](https://github.com/FreyrSCADA/DNP3/raw/master/img/dnpclientsimlogo_thump.jpg)](http://www.freyrscada.com/dnp3-ieee-1815-Client-Simulator.php)
 
 
 ## Features
@@ -277,7 +271,7 @@ FreyrSCADA DNP3 Windows SDK contains Win DLL (precompiled library), Static link 
 
 We used Visual studio compiler to create the dll, sample test projects.
 
-[![DNP3 Protocol - Outstation Server, Client Master - Windows Software Development Kit - C C++ C# .NET Programming](./img/dnpw320x220_win_sdk.jpg)](http://www.freyrscada.com/DNP3(IEEE-1815)-Windows-Software-Development-Kit(SDK).php)
+[![DNP3 Protocol - Outstation Server, Client Master - Windows Software Development Kit - C C++ C# .NET Programming](https://github.com/FreyrSCADA/DNP3/raw/master/img/dnpw320x220_win_sdk.jpg)](http://www.freyrscada.com/DNP3(IEEE-1815)-Windows-Software-Development-Kit(SDK).php)
 
 
 This evaluation package allows you to:
@@ -307,7 +301,7 @@ FreyrSCADA DNP3 Linux SDK contains Shared Library(.a) (precompiled library), Sta
 
 We used gcc compiler to create the Shared Library, sample test projects.
 
-[![DNP3 Protocol - Outstation Server, Client Master - Linux Software Development Kit - C, C++](./img/dnpw320x220_linux_sdk.jpg)](http://www.freyrscada.com/DNP3(IEEE-1815)-Linux-Software-Development-Kit(SDK).php)
+[![DNP3 Protocol - Outstation Server, Client Master - Linux Software Development Kit - C, C++](https://github.com/FreyrSCADA/DNP3/raw/master/img/dnpw320x220_linux_sdk.jpg)](http://www.freyrscada.com/DNP3(IEEE-1815)-Linux-Software-Development-Kit(SDK).php)
 
 
 This evaluation package allows you to:
