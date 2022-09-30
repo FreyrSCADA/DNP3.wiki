@@ -408,3 +408,13 @@ In the Development Bundle, We included DNP3 Outstation Server Simulator, Master 
 [telegram](https://t.me/s/dnp3_protocol)
 
 [instagram](https://www.instagram.com/explore/tags/dnp3_protocol/)
+
+
+[DNP3 Protocol Master Client SCADA Simulator User Manual](https://github.com/FreyrSCADA/DNP3/files/9683909/FreyrSCADA-DNP-Client-Simulator-User-Manual.pdf)
+
+[DNP3 Driver Object Variation Support Interoperability](https://github.com/FreyrSCADA/DNP3/files/9683910/FreyrSCADA-DNP-Driver-Object-Variation-Support.pdf)
+
+[DNP3 Outstation Server Simulator User Manual](https://github.com/FreyrSCADA/DNP3/files/9683911/FreyrSCADA-DNP-Server-Simulator-User-Manual.pdf)
+
+[Download DNP3 Protocol Development Bundle](https://github.com/FreyrSCADA/DNP3/files/9683912/ReadMe-DNP3-Development-Bundle.pdf)
+
